@@ -2,6 +2,8 @@
 
 A complete full-stack web application built with **React + Node.js + Express + MongoDB**.
 
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/73cd56f1-6888-4b07-b036-5978e4ea3d6e" />
+
 ---
 
 ## 📁 Project Structure
